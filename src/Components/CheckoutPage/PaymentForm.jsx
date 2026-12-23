@@ -4,7 +4,7 @@ import { CardElement, Elements, ElementsConsumer } from '@stripe/react-stripe-js
 import { loadStripe } from '@stripe/stripe-js';
 import ReviewOrder from './ReviewOrder';
 //Using stripe for dummy purchase flow
-const stripePromise = loadStripe(process.env.REACT_APP_STRIPE_PUBLIC_KEY);
+const stripePromise = loadStripe(import.meta.env.VITE_STRIPE_PUBLIC_KEY);
 
 const PaymentForm = ({ checkoutToken, nextStep, backStep, shippingDetails, onCaptureCheckout, timeout }) => {
   const handleSubmit = async (event, elements, stripe) => {
