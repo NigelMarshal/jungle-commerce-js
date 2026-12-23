@@ -26,5 +26,10 @@
     "eslint-plugin-react-hooks": "^7.1.1",
     "globals": "^17.15.1",
     "vite": "^8.4.5"
+  },
+  "overrides": {
+    "@chec/commerce.js": {
+      "axios": "^0.36.0"
+    }
   }
 }
