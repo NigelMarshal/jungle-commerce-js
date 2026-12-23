@@ -9,13 +9,18 @@ function FormInputField({ name, label, required, type, value }) {
         <Grid item xs={12} sm={6}>
             <Controller
                 defaultValue={value}
-                as={TextField}
                 control={control}
-                fullWidth
                 name={name}
-                label={label}
-                required={required}
-                type={type}
+                render={({ field: { ref, ...field } }) => (
+                    <TextField
+                        {...field}
+                        inputRef={ref}
+                        fullWidth
+                        label={label}
+                        required={required}
+                        type={type}
+                    />
+                )}
             />
         </Grid>
     );
