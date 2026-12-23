@@ -1,6 +1,6 @@
 # Jungle E-commerce JS
 
-This project was bootstrapped with [Create React App]
+This project is built with [Vite](https://vite.dev) and needs Node 20.19 or newer
 
 ### DEMO Link: https://junglecommercejs.netlify.app/
 
