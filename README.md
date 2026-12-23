@@ -1,6 +1,6 @@
 # Jungle E-commerce JS
 
-This project is built with [Vite](https://vite.dev) and needs Node 20.19 or newer
+This project is built with [Vite](https://vite.dev) and needs Node 20.19+, 22.13+ or 24+
 
 ### DEMO Link: https://junglecommercejs.netlify.app/
 
