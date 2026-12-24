@@ -2,9 +2,6 @@
 
 This project is built with [Vite](https://vite.dev) and needs Node 20.19+, 22.13+ or 24+
 
-### DEMO Link: https://junglecommercejs.netlify.app/
-
-
 ## What's this about?
 
 This lil' SPA is a mini web store powered by:
